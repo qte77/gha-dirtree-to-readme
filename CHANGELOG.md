@@ -39,6 +39,8 @@ Types of changes:
 - The Pages workflow builds and deploys in two jobs, so the deploy no longer starts in the same
   second as the artifact upload and fails with `No artifacts named "github-pages"`. Only the
   deploy job can write to Pages.
+- The Pages workflow runs one deploy at a time, so an older build can no longer finish last and
+  replace a newer site
 - The floating `v<major>` tag moves only when the release tag is the highest `vMAJOR.Y.Z` tag, in both
   `tag-release` and `publish-release`. Re-publishing an older tag used to move it backward (since #123)
 - Bump workflow passes `github.ref_name`, step outputs and workflow env values through `env:` and quotes them as shell variables instead of expanding `${{ }}` inside `run:`, closing the CodeFactor/zizmor `template-injection` findings
