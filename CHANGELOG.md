@@ -18,6 +18,8 @@ Types of changes:
 
 ### Changed
 
+- uv refuses packages younger than 3 days (`exclude-newer = "3 days"`) instead of everything released after
+  2026-11-02, which made the Dependabot uv updates fail. Needs uv 0.9.17 or later
 - Dependabot opens version updates once a month, one PR per ecosystem, major versions included
 - `codeql.yaml` and `ruff.yaml` run on pull requests and on pushes to `main`, no longer on pushes to other branches
 - CodeQL `init`, `autobuild` and `analyze` move together from codeql-action v4.39.3 to v4.39.5

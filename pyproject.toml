@@ -27,7 +27,8 @@ pythonpath = ["src"]
 
 [tool.uv]
 package = true
-exclude-newer = "2026-11-02T00:00:00Z"
+# Packages younger than 3 days wait. For an urgent fix, exempt the package: exclude-newer-package = { NAME = false }
+exclude-newer = "3 days"
 
 [tool.ruff]
 target-version = "py312"
