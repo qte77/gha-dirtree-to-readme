@@ -18,6 +18,8 @@ Types of changes:
 
 ### Changed
 
+- `pytest.yaml` runs with a read-only token that is not kept in the checkout, and fails when `uv.lock` does not match
+  `pyproject.toml` instead of updating it silently
 - `pytest.yaml` also runs when only `uv.lock` changes, as in Dependabot's uv updates
 - uv refuses packages younger than 3 days (`exclude-newer = "3 days"`) instead of everything released after
   2026-11-02, which made the Dependabot uv updates fail. Needs uv 0.9.17 or later
