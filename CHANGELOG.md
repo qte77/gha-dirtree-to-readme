@@ -18,6 +18,7 @@ Types of changes:
 
 ### Changed
 
+- `pytest.yaml` also runs when only `uv.lock` changes, as in Dependabot's uv updates
 - uv refuses packages younger than 3 days (`exclude-newer = "3 days"`) instead of everything released after
   2026-11-02, which made the Dependabot uv updates fail. Needs uv 0.9.17 or later
 - Dependabot opens version updates once a month, one PR per ecosystem, major versions included
