@@ -58,6 +58,7 @@ Types of changes:
 ### Security
 
 - Pinned every remaining `uses:` ref in `.github/workflows/*` and `action.yaml` to its commit SHA (`actions/checkout@v7`, `callowayproject/bump-my-version@1.4.1`, `github/codeql-action/{init,autobuild,analyze}@v4`, `actions/configure-pages@v6`, `astral-sh/setup-uv@v7`, `actions/upload-pages-artifact@v5`, `actions/deploy-pages@v5`, `astral-sh/ruff-action@v3`, `actions/setup-python@v6`), required by the org's new SHA-pinning Actions policy. No version changes.
+- `uv.lock`: `wcmatch` 11.2 -> 13.0.2 (a transitive dependency via `mkdocs-awesome-pages-plugin`, docs group) for GHSA-5fhc-4v76-7q52 (Dependabot alert 27); `bracex` 3.2 -> 3.4 follows. Lockfile only.
 
 ---
 
