@@ -29,8 +29,8 @@ Types of changes:
   (`915412ff`). CodeQL refuses mixed versions across steps, so the three single-step Dependabot
   bumps each failed Analyze. Dependabot now groups `github/codeql-action*` into one PR
 - Re-pinned the qte77/.github reusable workflows (`bump-version.yml`, `publish-release.yml`, `tag-release.yml`) from v0.1.2 to the v0.1.3 tag commit: the bump stops when the base branch moved after its checkout (qte77/.github#82); Release notes drop a trailing `---` separator (qte77/.github#84)
-- Claude Code `.claude/settings.json` sets `BASH_MAX_OUTPUT_LENGTH` to `15000` and
-  `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE` to `50` ([docs](https://code.claude.com/docs/en/env-vars))
+- Claude Code `.claude/settings.json` sets `BASH_MAX_OUTPUT_LENGTH` to `15000`
+  ([docs](https://code.claude.com/docs/en/env-vars))
 - Release flow moved to the `qte77/.github` reusables, pinned to the v0.1.2 tag commit (`@aeef158f…  # v0.1.2`) (#95):
   `bump-my-version.yaml` now only bumps (signed bump commit, `uv.lock` resynced, bump PR); the new `tag-release.yaml`
   tags `vX.Y.Z`, publishes the Release and moves the floating major tag once the bump PR is merged to `main`; the new
