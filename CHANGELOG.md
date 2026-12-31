@@ -18,6 +18,9 @@ Types of changes:
 
 ### Changed
 
+- `.claude/settings.json` no longer sets `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE`:
+  with the user-level `CLAUDE_CODE_AUTO_COMPACT_WINDOW=200000` it made
+  compaction fire at about 100K tokens
 - `pytest.yaml` runs with a read-only token that is not kept in the checkout, and fails when `uv.lock` does not match
   `pyproject.toml` instead of updating it silently
 - `pytest.yaml` also runs when only `uv.lock` changes, as in Dependabot's uv updates
